@@ -1,0 +1,13 @@
+# Vim temporary files
+*.swp
+*.swo
+*.swn
+
+# Simulation outputs
+SIM/transcript
+SIM/*.wlf
+SIM/*.vcd
+SIM/*.log
+
+# Simulator generated files
+work/
